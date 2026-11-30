@@ -92,8 +92,9 @@ https://an-jung16.github.io/SW-portpolio/
 | **도서 리뷰 서비스**<br>DB부터 화면까지 혼자 완성한 풀스택 서비스 | 개인 프로젝트 | 전체 (DB · 서버 · 화면) | Node.js, Express, Vue.js, MariaDB | [보기](./projects/bookreview.html) |
 
 ### 학부 연구 프로젝트
+
 | 프로젝트 | 기간 | 사용 도구 |
-|---|---|---|
+| :--- | :---: | :--- |
 | Sentinel 위성영상 기반 농림 수문 분석 | 4개월 | Python, GDAL, ESA SNAP, QGIS |
 | RNN 기반 모델 활용 산불 예측 | 1개월 | Python, GDAL, ESA SNAP, QGIS |
 | YOLO 기반 해양 침적 쓰레기 탐지 및 분류 연구 | 2개월 | Python, PyTorch |
