@@ -93,12 +93,13 @@ https://an-jung16.github.io/SW-portpolio/
 
 ### 학부 연구 프로젝트
 
-| 프로젝트 | 기간 | 사용 도구 |
-| :--- | :---: | :--- |
-| Sentinel 위성영상 기반 농림 수문 분석 | 4개월 | Python, GDAL, ESA SNAP, QGIS |
-| RNN 기반 모델 활용 산불 예측 | 1개월 | Python, GDAL, ESA SNAP, QGIS |
-| YOLO 기반 해양 침적 쓰레기 탐지 및 분류 연구 | 2개월 | Python, PyTorch |
-| SCNN 기반 태풍 경로 분석 및 예측 | 6개월 | Python, PyTorch, GDAL, QGIS |
+- Sentinel 위성영상 기반 농림 수문 분석 (4개월) — Python, GDAL, ESA SNAP, QGIS
+
+- RNN 기반 모델 활용 산불 예측 (1개월) — Python, GDAL, ESA SNAP, QGIS
+
+- YOLO 기반 해양 침적 쓰레기 탐지 및 분류 연구 (2개월) — Python, PyTorch
+
+- SCNN 기반 태풍 경로 분석 및 예측 (6개월) — Python, PyTorch, GDAL, QGIS
 
 ---
 
